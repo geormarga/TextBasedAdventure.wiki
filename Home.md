@@ -1,2 +1,3 @@
-![](http://imgur.com/UkwDV0Q)Welcome to the TextBasedAdventure wiki!
+![](http://i.imgur.com/UkwDV0Q.png)
+Welcome to the TextBasedAdventure wiki!
 
